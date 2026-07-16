@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zyvora Style</title>
+  <link rel="icon" type="image/png" href="image">
+
+  <style>
+    body{ margin:0; font-family: Arial, sans-serif; background:#0d0d0d; color:#fff; }
+
+    .topbar{
+      display:flex;
+      align-items:center;
+      gap:22px;
+      padding:14px 24px;
+      background:#161616;
+      border-bottom:1px solid #2a2a2a;
+      white-space:nowrap;
+      overflow-x:auto;
+      animation: slideDown 0.6s ease;
+    }
+
+    @keyframes slideDown{
+      from{ transform: translateY(-100%); opacity:0; }
+      to{ transform: translateY(0); opacity:1; }
+    }
+
+    .topbar a{
+      position:relative;
+      color:#fff;
+      text-decoration:none;
+      font-size:0.95rem;
+      padding-bottom:4px;
+      transition: color .25s;
+    }
+    .topbar a::after{
+      content:'';
+      position:absolute;
+      left:0; bottom:0;
+      width:0%;
+      height:2px;
+      background:#a259ff;
+      transition: width .3s ease;
+    }
+    .topbar a:hover{ color:#a259ff; }
+    .topbar a:hover::after{ width:100%; }
+
+    .topbar input{
+      flex:1;
+      min-width:120px;
+      padding:6px 12px;
+      border-radius:20px;
+      border:1px solid #333;
+      background:#0d0d0d;
+      color:#fff;
+      outline:none;
+      transition: border-color .3s;
+    }
+    .topbar input:focus{ border-color:#a259ff; }
+
+    .topbar button{
+      padding:6px 16px;
+      border:none;
+      border-radius:20px;
+      background:#a259ff;
+      color:#fff;
+      cursor:pointer;
+      transition: transform .2s, background .2s;
+    }
+    .topbar button:hover{
+      background:#8a3ff0;
+      transform: scale(1.06);
+    }
+
+    h1, h2{ text-align:center; color:#a259ff; }
+    p.copy{ color:#eee; }
+
+    .section{ max-width:900px; margin:40px auto; text-align:center; padding:0 20px; }
+
+    .slider{
+      width:500px;
+      max-width:90vw;
+      height:380px;
+      margin:20px auto;
+      overflow:hidden;
+      border-radius:10px;
+    }
+    .slides{
+      display:flex;
+      width:500%;
+      animation:slide 15s infinite;
+    }
+    .slides img{
+      width:500px;
+      height:380px;
+      object-fit:cover;
+      flex-shrink:0;
+    }
+
+    @keyframes slide{
+      0%,15%{ transform:translateX(0%); }
+      20%,35%{ transform:translateX(-20%); }
+      40%,55%{ transform:translateX(-40%); }
+      60%,75%{ transform:translateX(-60%); }
+      80%,95%{ transform:translateX(-80%); }
+      100%{ transform:translateX(0%); }
+    }
+
+    .about-row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:30px;
+      max-width:1200px;
+      margin:auto;
+      padding:30px;
+      flex-wrap:wrap;
+    }
+    .about-row iframe{
+      width:600px;
+      max-width:100%;
+      height:550px;
+      border:0;
+      border-radius:10px;
+      flex:1;
+    }
+    .about-row .about-text{
+      flex:1;
+      min-width:280px;
+    }
+    .about-text p{
+      font-size:18px;
+      line-height:1.8;
+      text-align:justify;
+    }
+
+    footer{
+      background:#111;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+    footer a{ color:#00bfff; text-decoration:none; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#categories">Categories</a>
+    <a href="#offers">Offers</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <input type="text" placeholder="Search products...">
+    <button type="button">Search</button>
+  </div>
+
+  <h1>TODAY IS BEST DAY YOU FEEL?</h1>
+
+  <div class="section">
+    <p class="copy">
+      A fashion event is a special occasion where designers display their latest clothing collections.
+      It brings together models, celebrities, photographers, buyers, and fashion enthusiasts. These events
+      showcase new trends in clothing, footwear, accessories, and makeup. Fashion events help designers
+      introduce their creative ideas to the public. They also provide opportunities for brands to promote
+      their products and gain recognition. Many fashion events include runway shows, exhibitions, and award
+      ceremonies. They encourage creativity, innovation, and cultural exchange in the fashion industry.
+      Fashion events inspire people to explore new styles and improve their sense of fashion. They also
+      support young designers by giving them a platform to showcase their talent. Overall, fashion events
+      play an important role in shaping global fashion trends and celebrating creativity.
+    </p>
+    <img src="fashion desig.jpg" width="300" alt="Fashion design">
+  </div>
+
+  <div class="section">
+    <p class="copy">
+      Discover the latest fashion collection at our Fashion Event! Explore stylish dresses, trendy
+      accessories, elegant footwear, and premium beauty products. Enjoy exclusive discounts, limited-time
+      offers, and high-quality designs for every style.
+    </p>
+    <h1>THANK YOU</h1>
+    <h3><a href="https://www.myntra.com/nu-best-seller-styles" style="color:#a259ff;">Shop the collection</a></h3>
+    <h3>Number: (212) 555-0142</h3>
+  </div>
+
+  <hr>
+
+  <div class="section">
+    <h1>Myntra Big Sale</h1>
+    <h2>Shoes</h2>
+    <p class="copy">
+      Discover premium fashion brands with the latest shoes, dresses, and jewelry collections. Shop
+      stylish products at affordable prices and enjoy exclusive offers, top-quality designs, and the
+      newest fashion trends. Upgrade your style with trusted brands and find the perfect look for every
+      occasion.
+    </p>
+
+    <div class="slider">
+      <div class="slides">
+        <img src="X.jpg" alt="Shoe design 1">
+        <img src="shoes is best.jpg" alt="Shoe design 2">
+        <img src="Adidas Samba OG SNEAKER-SHOE Poster Design.jpg" alt="Adidas Samba OG sneaker">
+        <img src="Creative Poster design.jpg" alt="Creative poster design">
+        <img src="Santor_a Forest Green Sneakers _ Retro Mesh Runner Shoes.jpg" alt="Santoro forest green sneakers">
+      </div>
+    </div>
+
+    <h1><a href="https://www.myntra.com/shoes?rawQuery=shoes" style="color:#a259ff;">www.myntra.com</a></h1>
+
+    <p class="copy" style="text-align:left;">
+      <strong>Luxury Sneaker Collection</strong><br><br>
+      Experience the perfect combination of luxury, comfort, and modern design with our premium sneaker
+      collection. Every shoe is crafted using high-quality materials for exceptional durability and
+      long-lasting performance. The lightweight construction and advanced cushioning provide superior
+      comfort throughout the day. A stylish, contemporary design makes these sneakers suitable for casual,
+      business, and sports-inspired fashion. Breathable technology helps keep your feet cool and fresh
+      during every step. The anti-slip rubber outsole offers excellent grip and stability on different
+      surfaces. Precision stitching and elegant finishes reflect outstanding craftsmanship in every detail.
+      Available in multiple premium colors and sizes, these sneakers complement every wardrobe. Designed
+      for people who appreciate quality, style, and confidence, our collection delivers a first-class
+      wearing experience. Upgrade your everyday look with footwear that combines innovation, elegance, and
+      timeless luxury.
+    </p>
+  </div>
+
+  <hr>
+  <hr>
+
+  <div class="section">
+    <p class="copy">
+      Myntra is one of the best online shopping platforms for buying stylish watches. During sale events,
+      customers can get amazing discounts on top watch brands. Popular brands like Fastrack, Titan, Timex,
+      Casio, and Sonata are available at special prices. Many watches are offered with discounts of up to
+      80% during major sales. Customers can also use bank offers and coupons to save more money. Myntra
+      provides watches for men, women, and kids in many attractive designs. Smartwatches and analog watches
+      are both available at affordable prices. Shopping on Myntra is easy, safe, and convenient with fast
+      delivery. Customers can also enjoy easy returns and secure payment options. Buy your favorite watch
+      during the Myntra sale and enjoy great savings.
+    </p>
+
+    <div class="slider">
+      <div class="slides">
+        <img src="watch.jpg" alt="Watch collection 1">
+        <img src="watch2.jpg" alt="Watch collection 2">
+        <img src="Legacy on your wrist _ Try Modenox brand with pure love and happiness ☺️😊.jpg" alt="Rolex Daytona visualization">
+        <img src="Luxury Men’s Watches – Timeless Elegance.jpg" alt="Luxury men's watches">
+        <img src="Rolex daytona visualization.jpg" alt="Watch collection 3">
+      </div>
+    </div>
+
+    <h1><a href="https://www.myntra.com/watch?rawQuery=watch" style="color:#a259ff;">Watch Collection</a></h1>
+  </div>
+
+  <hr>
+
+  <div class="section">
+    <video width="800" height="600" src="videoplayback.mp4" controls autoplay muted loop></video>
+  </div>
+
+  <hr>
+
+  <div class="about-row">
+    <iframe
+      src="https://www.limeroad.com/?srsltid=AfmBOopWO8E5nCGjRkZG4nXhKIk6Cn47b_UHDUNxDp__BkagugU6eLSs"
+      title="LimeRoad"
+      loading="lazy">
+    </iframe>
+
+    <div class="about-text">
+      <h2>About LimeRoad</h2>
+      <p>
+        LimeRoad is a popular online fashion shopping website in India. It offers stylish clothing, shoes,
+        bags, watches, and accessories for men, women, and kids. Customers can explore the latest fashion
+        trends from trusted brands at affordable prices. The platform provides secure online payments, fast
+        delivery, and easy returns. LimeRoad makes shopping simple, enjoyable, and convenient for everyone
+        who loves fashion.
+      </p>
+    </div>
+  </div>
+
+  <hr>
+  <hr>
+
+  <footer>
+    <h3>Contact Us</h3>
+    <p>🌐 Website: <a href="https://www.yourwebsite.com">www.yourwebsite.com</a></p>
+    <p>📘 Facebook: <a href="https://www.facebook.com/" target="_blank">Visit Our Facebook Page</a></p>
+    <p>📞 Contact: <a href="tel:+12125550147">(212) 555-0147</a></p>
+    <p>&copy; 2026 Your Website. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
